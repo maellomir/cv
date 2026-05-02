@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - toc.js
+
+website:
+  title: "Maxim Miroshnichenko CV"
+  search: true
+  navbar:
+    title: false
+    pinned: true
+    right:
+      - href: index.qmd
+        text: CV
+      - href: cv-pdf.pdf
+        text: PDF
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    include-after-body: toc.html
+    toc: true
+    toc-depth: 2
+    toc-title: "Contents"
+    toc-location: right
+    page-layout: article
+    grid:
+      body-width: 820px
+      margin-width: 240px
+      sidebar-width: 0px
+      gutter-width: 1.5rem
+
+bibliography: publications.bib
+csl: publications.csl

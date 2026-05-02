@@ -1,0 +1,116 @@
+---
+title: "Max"
+format:
+  modern2-cv-pdf: default
+
+author: "Max"
+jobtitle: "Mathematical Modeling | Systems Biology | Bioinformatics"
+
+cvcolor:
+  main: 2B6777
+  accent: 52AB98
+
+sidebar:
+  bullets:
+    - "Russia / Netherlands"
+    - "Systems biology"
+    - "Mathematical modeling"
+  sections:
+    - name: Contact
+      items:
+        - icon: envelope
+          text: "your.email@example.com"
+        - icon: github
+          text: "YOUR_USERNAME"
+          href: "https://github.com/YOUR_USERNAME"
+        - icon: home
+          text: "Online CV"
+          href: "https://YOUR_USERNAME.github.io/academic-cv/"
+    - name: Skills
+      items:
+        - text: Julia
+          exp:
+            text: "ODE/DDE modeling"
+            num: 0.8
+        - text: Python
+          exp:
+            text: "data analysis"
+            num: 0.7
+        - text: SciML
+          exp:
+            text: "modeling"
+            num: 0.7
+        - text: Git/GitHub
+          exp:
+            text: "projects"
+            num: 0.6
+    - name: Tools
+      items:
+        - VS Code
+        - Jupyter
+        - Quarto
+        - GitHub
+        - DifferentialEquations.jl
+
+bibliography: publications.bib
+execute:
+  echo: false
+---
+
+# Max
+
+**Mathematical modeling | Systems biology | Bioinformatics**
+
+[GitHub](https://github.com/maellomir) · [ORCID](#) · [Google Scholar](#) · [Download PDF](cv-pdf.pdf)
+
+## Research interests
+
+I work on mathematical modeling of biological systems, with a focus on intracellular cell death mechanisms, immune response dynamics, and systems biology.
+
+My current interests include:
+
+- TNF-mediated necroptosis
+- ODE and DDE models
+- Within-host viral infection models
+- Systems biology and bioinformatics
+- Machine learning for biological data
+
+## Education
+
+**PhD / Aspirantura**  
+Institution name, field  
+Year–present
+
+**MSc**  
+Institution name, field  
+Year–Year
+
+## Publications
+
+::: {#refs}
+:::
+
+## Conference presentations
+
+**2026** — Title of presentation  
+Conference name, type of presentation.
+
+**2025** — Title of presentation  
+Conference name, type of presentation.
+
+## Research projects
+
+### TNF-mediated necroptosis model
+
+Mathematical model of intracellular TNF-mediated necroptosis based on protein interaction dynamics.
+
+### Within-host SARS-CoV-2 immune response model
+
+ODE/DDE model describing viral infection dynamics, immune response, cytokine production, and cell population changes.
+
+## Technical skills
+
+**Programming:** Julia, Python, R  
+**Modeling:** ODEs, DDEs, parameter estimation, optimization  
+**Tools:** Git, GitHub, VS Code, Jupyter, SciML  
+**Fields:** Systems biology, bioinformatics, mathematical biology

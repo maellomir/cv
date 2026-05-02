@@ -1,0 +1,8 @@
+## Publication metrics
+
+<span class="meta">Citation counts from OpenAlex. Updated: 2026-05-02.</span>
+
+**A Modular Mathematical Model of the Immune Response for Investigating the Pathogenesis of Infectious Diseases**  
+Viruses, 2025.  
+<span class="meta">Citations: 3 · Source: [OpenAlex](https://openalex.org/W4409658205) · Updated: 2026-05-02</span>
+

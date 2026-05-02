@@ -1,0 +1,117 @@
+---
+pagetitle: "Maxim Miroshnichenko CV"
+description: "Mathematical modeling, systems biology, and bioinformatics"
+title-block-style: none
+nocite: '@*'
+---
+::: {.cv-hero}
+
+::: {.cv-photo}
+![](content/profile_photo.png)
+:::
+
+::: {.cv-intro}
+# Maxim Miroshnichenko
+
+**Mathematical modeling | Systems biology | Bioinformatics**
+
+::: {.cv-affiliation}
+Sirius University of Science and Technology · Sirius, Russia
+:::
+
+::: {.cv-links}
+<a class="cv-link" href="mailto:elloquse@gmail.com"><img src="content/mail_logo.png" alt="" class="cv-link-icon">Email</a>
+<a class="cv-link" href="https://t.me/Elquse"><img src="content/telegram_logo.png" alt="" class="cv-link-icon">Telegram</a>
+<a class="cv-link" href="https://github.com/maellomir"><img src="content/github.png" alt="" class="cv-link-icon">GitHub</a>
+<a class="cv-link" href="https://orcid.org/0009-0008-0843-6083"><img src="content/orcid.png" alt="" class="cv-link-icon">ORCID</a>
+:::
+:::
+
+:::
+
+## Research interests
+
+My research focuses on mechanistic modeling of biological systems, particularly immune response dynamics and regulated cell death. I am interested in how intracellular signaling mechanisms, such as TNF-mediated necroptosis, can be connected to population-level and tissue-level inflammatory processes.
+
+Current research directions:
+
+- intracellular models of cell death signaling
+- within-host models of viral infection and immune response
+- multiscale modeling of cell death-driven inflammation
+- differential-equation and agent-based models of biological systems
+- Julia and Python-based computational workflows
+
+## Education
+
+::: {.education-list}
+
+::: {.education-item}
+::: {.education-logo}
+![](content/sirius_logo_eng.png){fig-alt="Sirius University logo"}
+:::
+::: {.education-text}
+**PhD Student in Computational Biology**  
+Sirius University of Science and Technology  
+Computational Biology track  
+2023–present
+:::
+:::
+
+::: {.education-item}
+::: {.education-logo}
+![](content/nsu_logo_eng.png){fig-alt="Novosibirsk State University logo"}
+:::
+::: {.education-text}
+**MSc in Information Biology and Bioinformatics**  
+Novosibirsk State University  
+Faculty of Natural Sciences, Department of Information Biology  
+GPA: 4.88 / 5  
+2021–2023
+:::
+:::
+
+::: {.education-item}
+::: {.education-logo}
+![](content/tsu_logo_eng.png){fig-alt="Tomsk State University logo"}
+:::
+::: {.education-text}
+**BSc in Biology**  
+Tomsk State University  
+Biological Institute, Department of Plant Physiology, Biotechnology and Bioinformatics  
+GPA: 4.875 / 5  
+2017–2021
+:::
+:::
+
+:::
+
+## Publications
+
+{{< include content/publications.qmd >}}
+
+## Conference presentations
+
+{{< include content/conferences.qmd >}}
+
+## Research projects
+
+### Clonal hematopoiesis and solid tumor treatment
+
+Development of a hybrid mathematical model combining ODE/SDE systems with an agent-based approach to study how mutations in hematopoietic stem cells shape clonal hematopoiesis and influence treatment response in solid tumors.
+
+### Within-host SARS-CoV-2 infection and immune response
+
+Development of a multiscale within-host model of SARS-CoV-2 infection in the respiratory tract, combining ODE/SDE dynamics, agent-based modeling, spatial viral spread, inflammation, intracellular cell death processes, and fibrosis development.
+
+### TNF-mediated necroptosis
+
+Development of a mechanistic ODE model of TNF-mediated necroptosis that extends classical cytoplasmic signaling descriptions by explicitly incorporating nuclear translocation and compartment-specific protein dynamics.
+
+## Additional academic activities
+
+{{< include content/additional_academic_activities.qmd >}}
+
+## Technical skills
+
+{{< include content/technical_skills.qmd >}}
+

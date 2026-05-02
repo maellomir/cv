@@ -1,0 +1,8 @@
+/.quarto/
+**/*.quarto_ipynb
+*.aux
+*.log
+*.out
+*.tex
+*.fdb_latexmk
+__pycache__/

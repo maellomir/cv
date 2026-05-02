@@ -1,0 +1,66 @@
+::: {.skills-grid}
+
+::: {.skill-card}
+**Programming**
+
+::: {.skill-tags}
+<span class="tag">Julia</span>
+<span class="tag">Python</span>
+<span class="tag">R</span>
+<span class="tag">JavaScript</span>
+:::
+
+:::
+
+::: {.skill-card}
+**Mathematical modeling**
+
+::: {.skill-tags}
+<span class="tag">ODEs</span>
+<span class="tag">DDEs</span>
+<span class="tag">SDEs</span>
+<span class="tag">agent-based models</span>
+<span class="tag">dynamical systems</span>
+<span class="tag">optimization</span>
+:::
+
+:::
+
+::: {.skill-card}
+**Bioinformatics**
+
+::: {.skill-tags}
+<span class="tag">Genomic data analysis</span>
+<span class="tag">Transcriptomic data analysis</span>
+<span class="tag">Metagenomic data analysis</span>
+<span class="tag">Functional enrichment analysis</span>
+:::
+
+:::
+
+::: {.skill-card}
+**Computational tools**
+
+::: {.skill-tags}
+<span class="tag">Git</span>
+<span class="tag">GitHub</span>
+<span class="tag">Bash</span>
+<span class="tag">Linux</span>
+<span class="tag">Docker</span>
+<span class="tag">Conda</span>
+<span class="tag">LaTeX</span>
+:::
+
+:::
+
+::: {.skill-card}
+**Languages**
+
+::: {.skill-tags}
+<span class="tag">Russian (native)</span>
+<span class="tag">English (B2/C1)</span>
+:::
+
+:::
+
+:::
