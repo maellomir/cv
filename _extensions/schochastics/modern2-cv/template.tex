@@ -1,0 +1,615 @@
+
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%	The MIT License (MIT)
+%
+%	Copyright (c) 2019 Jan Küster
+%
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions:
+%	
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%	THE SOFTWARE.
+%	
+%
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+
+%============================================================================%
+%
+%	DOCUMENT DEFINITION
+%
+%============================================================================%
+
+\documentclass[11pt,A4,english]{article}	
+
+
+%----------------------------------------------------------------------------------------
+%	ENCODING
+%----------------------------------------------------------------------------------------
+
+% we use utf8 since we want to build from any machine
+\usepackage[utf8]{inputenc}		
+\usepackage[USenglish]{isodate}
+\usepackage{fancyhdr}
+% \usepackage[numbers]{natbib}
+
+%----------------------------------------------------------------------------------------
+%	LOGIC
+%----------------------------------------------------------------------------------------
+
+% provides \isempty test
+\usepackage{xstring, xifthen}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage[english]{babel}
+\usepackage{blindtext}
+\usepackage{pdfpages}
+\usepackage{changepage}
+%----------------------------------------------------------------------------------------
+%	FONT BASICS
+%----------------------------------------------------------------------------------------
+
+% Helvetica-like typography. TeX Gyre Heros is the TeX clone of Helvetica.
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[scaled=0.96]{helvet}
+  \renewcommand*\familydefault{\sfdefault}
+  \usepackage[T1]{fontenc}
+\else
+  \usepackage{fontspec}
+  \setmainfont{TeX Gyre Heros}
+  \setsansfont{TeX Gyre Heros}
+\fi
+\usepackage{microtype}
+\usepackage{setspace}
+\setstretch{1.12}
+
+% more font size definitions
+\usepackage{moresize}
+
+%----------------------------------------------------------------------------------------
+%	FONT AWESOME ICONS
+%---------------------------------------------------------------------------------------- 
+
+% include the fontawesome icon set
+\usepackage{fontawesome5}
+
+% use to vertically center content
+% credits to: http://tex.stackexchange.com/questions/7219/how-to-vertically-center-two-images-next-to-each-other
+\newcommand{\vcenteredinclude}[1]{\begingroup
+\setbox0=\hbox{\includegraphics{#1}}%
+\parbox{\wd0}{\box0}\endgroup}
+\newcommand{\tab}[1]{\hspace{.2\textwidth}\rlap{#1}}
+% use to vertically center content
+% credits to: http://tex.stackexchange.com/questions/7219/how-to-vertically-center-two-images-next-to-each-other
+\newcommand*{\vcenteredhbox}[1]{\begingroup
+\setbox0=\hbox{#1}\parbox{\wd0}{\box0}\endgroup}
+
+% icon shortcut
+\newcommand{\icon}[2] { 							
+	\makebox(#2, #2){\textcolor{maincol}{\textcolor{maincol}{\faIcon{#1}}}}
+}	
+
+
+% icon with text shortcut
+\newcommand{\icontext}[3]{ 						
+	\noindent\begin{minipage}[t]{\mpwidth}
+		\vcenteredhbox{\icon{#1}{#2}}  \hspace{6pt}  \parbox[t]{0.78\mpwidth}{\footnotesize\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000\textcolor{darkcol}{#3}}
+	\end{minipage}
+}
+
+% icon with website url
+\newcommand{\iconhref}[4]{ 						
+    \noindent\begin{minipage}[t]{\mpwidth}
+		\vcenteredhbox{\icon{#1}{#2}}  \hspace{6pt} \parbox[t]{0.78\mpwidth}{\footnotesize\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000\href{#4}{\textcolor{darkcol}{#3}}}
+	\end{minipage}
+}
+
+% icon with email link
+\newcommand{\iconemail}[5]{ 						
+    \vcenteredhbox{\icon{#1}{#2}{#5}}  \hspace{2pt} \href{mailto:#4}{\textcolor{#5}{#3}}
+}
+
+%----------------------------------------------------------------------------------------
+%	PAGE LAYOUT  DEFINITIONS
+%----------------------------------------------------------------------------------------
+
+% page outer frames (debug-only)
+% \usepackage{showframe}		
+
+% we use paracol to display breakable two columns
+\usepackage{paracol}
+\usepackage{tikzpagenodes}
+\usetikzlibrary{calc}
+\usepackage{multicol}
+\usepackage{lipsum}
+\usepackage{atbegshi}
+% define page styles using geometry
+\usepackage[a4paper]{geometry}
+
+% compact page margins with enough breathing room for a two-column CV
+\geometry{top=1.35cm, bottom=1.35cm, left=1.35cm, right=1.35cm}
+
+\usepackage{fancyhdr}
+\pagestyle{empty}
+
+% space between header and content
+% \setlength{\headheight}{0pt}
+
+% indentation is zero
+\setlength{\parindent}{0mm}
+\setlength{\parskip}{0.34em}
+\setlist[itemize]{leftmargin=1.25em,itemsep=4pt,topsep=5pt,parsep=0pt}
+\sloppy
+\emergencystretch=2em
+
+%----------------------------------------------------------------------------------------
+%	TABLE /ARRAY DEFINITIONS
+%---------------------------------------------------------------------------------------- 
+
+% extended aligning of tabular cells
+\usepackage{array}
+
+% custom column right-align with fixed width
+% use like p{size} but via x{size}
+\newcolumntype{x}[1]{%
+>{\raggedleft\hspace{0pt}}p{#1}}%
+
+
+%----------------------------------------------------------------------------------------
+%	GRAPHICS DEFINITIONS
+%---------------------------------------------------------------------------------------- 
+
+%for header image
+\usepackage{graphicx}
+
+% use this for floating figures
+% \usepackage{wrapfig}
+% \usepackage{float}
+% \floatstyle{boxed} 
+% \restylefloat{figure}
+
+%for drawing graphics		
+\usepackage{tikz}			
+\usepackage{ragged2e}	
+\usetikzlibrary{shapes, backgrounds,mindmap, trees}
+
+%----------------------------------------------------------------------------------------
+%	Bibliography
+%---------------------------------------------------------------------------------------- 
+$if(csl-refs)$
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newlength{\cslentryspacingunit} % times entry-spacing
+\setlength{\cslentryspacingunit}{\parskip}
+\newenvironment{CSLReferences}[2] % #1 hanging-ident, #2 entry spacing
+ {\begin{list}{}{%
+  \setlength{\leftmargin}{0pt}%
+  \setlength{\rightmargin}{0pt}%
+  \setlength{\itemindent}{0pt}%
+  \setlength{\parindent}{0pt}%
+  \setlength{\parsep}{0pt}%
+  \setlength{\itemsep}{#2\cslentryspacingunit}%
+  \ifodd #1
+    \setlength{\leftmargin}{\cslhangindent}%
+    \setlength{\itemindent}{-\cslhangindent}%
+  \fi
+ }%
+ \renewcommand{\bibitem}[2][]{\item}}%
+ {\end{list}}
+\usepackage{calc}
+\providecommand{\citeproctext}{}
+\newcommand{\CSLBlock}[1]{#1\hfill\break}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{#1}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{#1}\break}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+$endif$
+
+$if(biblio-config)$
+$if(natbib)$
+\usepackage[$natbiboptions$]{natbib}
+\bibliographystyle{$if(biblio-style)$$biblio-style$$else$plainnat$endif$}
+$endif$
+$if(biblatex)$
+\usepackage[$if(biblio-style)$style=$biblio-style$,$endif$$for(biblatexoptions)$$biblatexoptions$$sep$,$endfor$]{biblatex}
+$for(bibliography)$
+\addbibresource{$bibliography$}
+$endfor$
+$endif$
+$endif$
+$if(nocite-ids)$
+\nocite{$for(nocite-ids)$$it$$sep$, $endfor$}
+$endif$
+%----------------------------------------------------------------------------------------
+%	Color DEFINITIONS
+%---------------------------------------------------------------------------------------- 
+\usepackage{transparent}
+\usepackage{color}
+\usepackage{xurl}
+
+% primary color
+\definecolor{maincol}{HTML}{$cvcolor.main$}
+
+% accent color, secondary
+% \definecolor{accentcol}{RGB}{ 250, 150, 10 }
+
+% dark color
+\definecolor{darkcol}{HTML}{2F3542}
+\definecolor{mutedcol}{HTML}{596273}
+
+% light color
+\definecolor{lightcol}{HTML}{F4F7F7}
+\definecolor{linecol}{HTML}{E5E7EB}
+
+\definecolor{accentcol}{HTML}{$cvcolor.accent$}
+
+
+
+% Package for links, must be the last package used
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\hypersetup{pdfborder={0 0 0}}
+\Urlmuskip=0mu plus 2mu
+
+% returns minipage width minus two times \fboxsep
+% to keep padding included in width calculations
+% can also be used for other boxes / environments
+\newcommand{\mpwidth}{\linewidth-\fboxsep-\fboxsep}
+	
+
+
+%============================================================================%
+%
+%	CV COMMANDS
+%
+%============================================================================%
+
+%----------------------------------------------------------------------------------------
+%	 CV LIST
+%----------------------------------------------------------------------------------------
+
+% renders a standard latex list but abstracts away the environment definition (begin/end)
+\newcommand{\cvlist}[1] {
+	\begin{itemize}{#1}\end{itemize}
+}
+
+%----------------------------------------------------------------------------------------
+%	 CV TEXT
+%----------------------------------------------------------------------------------------
+
+% base class to wrap any text based stuff here. Renders like a paragraph.
+% Allows complex commands to be passed, too.
+% param 1: *any
+\newcommand{\cvtext}[1] {
+	\par\noindent\begin{minipage}[t]{\mpwidth}
+		\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000 #1
+	\end{minipage}\par\vspace{3pt}
+}
+\newcommand{\cvtextsmall}[1] {
+	\par\noindent\begin{minipage}[t]{0.82\mpwidth}
+		\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000 #1
+	\end{minipage}\par
+}
+%----------------------------------------------------------------------------------------
+%	CV SECTION
+%----------------------------------------------------------------------------------------
+
+% Renders a a CV section headline with a nice underline in main color.
+% param 1: section title
+\newlength{\barw}
+\newcommand{\cvname}[1] {
+	\vspace{-2pt}
+	{\fontsize{26}{32}\selectfont\bfseries\textcolor{darkcol}{#1}}\par
+	\vspace{4pt}
+	\textcolor{accentcol}{\rule{0.17\linewidth}{2pt}}\par
+	\vspace{8pt}
+}
+
+\newcommand{\cvsection}[1] {
+	\Needspace{9\baselineskip}
+	\vspace{14pt}
+	{\Large\bfseries\textcolor{darkcol}{#1}}\par
+	\vspace{2pt}
+	\textcolor{accentcol}{\rule{0.34\linewidth}{1.4pt}}\par
+	\vspace{7pt}
+}
+
+\newcommand{\cvsubsection}[1] {
+	\vspace{5pt}
+	{\normalsize\bfseries\textcolor{darkcol}{#1}}\par
+	\vspace{2pt}
+}
+
+\newcommand{\cveducation}[4] {
+	\Needspace{4\baselineskip}
+	\par\noindent\begin{minipage}{\mpwidth}
+		\begin{tabular*}{\mpwidth}{@{}p{0.72\mpwidth}@{\extracolsep{\fill}}p{0.22\mpwidth}@{}}
+			\begin{minipage}[t]{0.72\mpwidth}
+				\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000
+				{\bfseries\textcolor{darkcol}{#1}}\par
+				{\textcolor{maincol}{#3}}\par
+				{\small\textcolor{mutedcol}{#4}}
+			\end{minipage}
+			&
+			\raggedleft{\footnotesize\textcolor{mutedcol}{#2}}
+		\end{tabular*}
+	\end{minipage}\par\vspace{9pt}
+}
+
+\newcommand{\cvdateditem}[3] {
+	\Needspace{5\baselineskip}
+	\par\noindent\begin{tabular*}{\mpwidth}{@{}p{0.15\mpwidth}@{\hspace{0.035\mpwidth}}p{0.79\mpwidth}@{}}
+		{\small\bfseries\textcolor{maincol}{#1}} &
+		\begin{minipage}[t]{0.79\mpwidth}
+			\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000
+			{\bfseries\textcolor{darkcol}{#2}}\par
+			{\small #3}
+		\end{minipage}
+	\end{tabular*}\par\vspace{7pt}
+}
+
+\newcommand{\cvprojectitem}[3] {
+	\Needspace{5\baselineskip}
+	\par\noindent\begin{minipage}{\mpwidth}
+		\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000
+		{\bfseries\large\textcolor{darkcol}{#1}}\par
+		{\footnotesize\bfseries\textcolor{maincol}{#2}}\par
+		\vspace{2pt}
+		#3
+	\end{minipage}\par\vspace{10pt}
+}
+
+\newcommand{\cvskillcell}[2] {
+	\begin{minipage}[t]{0.46\mpwidth}
+		\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000
+		{\bfseries\textcolor{darkcol}{#1}}\par
+		\vspace{2pt}
+		{\small\textcolor{mutedcol}{#2}}
+	\end{minipage}
+}
+
+\newcommand{\cvskillrow}[4] {
+	\par\noindent
+	\cvskillcell{#1}{#2}\hfill\cvskillcell{#3}{#4}
+	\par\vspace{9pt}
+}
+
+\newcommand{\cvskillsingle}[2] {
+	\par\noindent
+	\begin{minipage}[t]{0.46\mpwidth}
+		\RaggedRight\hyphenpenalty=10000\exhyphenpenalty=10000
+		{\bfseries\textcolor{darkcol}{#1}}\par
+		\vspace{2pt}
+		{\small\textcolor{mutedcol}{#2}}
+	\end{minipage}
+	\par\vspace{9pt}
+}
+
+\newcommand{\cvheadline}[1] {
+	\vspace{16pt}
+	\cvtext{
+		\textbf{\Huge{\textcolor{accentcol}{#1}}}\\[-4pt]
+		 
+	}
+}
+
+\newcommand{\cvsubheadline}[1] {
+	\vspace{16pt}
+	\cvtext{
+		\textbf{\huge{\textcolor{darkcol}{#1}}}\\[-4pt]
+		 
+	}
+}
+%----------------------------------------------------------------------------------------
+%	META SKILL
+%----------------------------------------------------------------------------------------
+
+% Renders a progress-bar to indicate a certain skill in percent.
+% param 1: name of the skill / tech / etc.
+% param 2: level (for example in years)
+% param 3: percent, values range from 0 to 1
+\newcommand{\cvskill}[3] {
+	\begin{tabular*}{\mpwidth}{p{0.42\mpwidth}  p{0.48\mpwidth}}
+ 		\textcolor{darkcol}{\textbf{#1}} & \raggedleft\textcolor{mutedcol}{\footnotesize #2}\\
+	\end{tabular*}%
+	
+	\vspace{2pt}
+	\begin{tikzpicture}[scale=1,rounded corners=2pt,very thin]
+		\fill [lightcol] (0,0) rectangle (1\mpwidth, 0.12);
+		\fill [accentcol] (0,0) rectangle (#3\mpwidth, 0.12);
+  	\end{tikzpicture}%
+}
+
+
+%----------------------------------------------------------------------------------------
+%	 CV EVENT
+%----------------------------------------------------------------------------------------
+
+% Renders a table and a paragraph (cvtext) wrapped in a parbox (to ensure minimum content
+% is glued together when a pagebreak appears).
+% Additional Information can be passed in text or list form (or other environments).
+% the work you did
+% param 1: time-frame i.e. Sep 14 - Jan 15 etc.
+% param 2:	 event name (job position etc.)
+% param 3: Customer, Employer, Industry
+% param 4: Short description
+% param 5: work done (optional)
+% param 6: technologies include (optional)
+% param 7: achievements (optional)
+\newcommand{\cvevent}[4] {
+	
+	% we wrap this part in a parbox, so title and description are not separated on a pagebreak
+	% if you need more control on page breaks, remove the parbox
+	\parbox{\mpwidth}{
+		\begin{tabular*}{1\mpwidth}{p{0.66\mpwidth}  r}
+	 		\textcolor{black}{\textbf{#2}} & \colorbox{accentcol}{\makebox[0.32\mpwidth]{\textcolor{white}{\textbf{#1}}}} \\
+			\textcolor{maincol}{#3} & \\
+		\end{tabular*}\\[8pt]
+	
+		\ifthenelse{\isempty{#4}}{}{
+			\cvtext{#4}\\
+		}
+	}
+	\vspace{14pt}
+}
+
+\newcommand{\cvproj}[3] {
+	\parbox{\mpwidth}{
+		\begin{tabular*}{1\mpwidth}{p{0.66\mpwidth}  r}
+	 		\textcolor{black}{\textbf{#1}} & \\
+			\textcolor{maincol}{#2} & \\
+		\end{tabular*}\\[4pt]
+	
+		\ifthenelse{\isempty{#3}}{}{
+			\cvtext{#3}\\
+		}
+	}
+	\vspace{14pt}
+}
+
+%----------------------------------------------------------------------------------------
+%	 CV META EVENT
+%----------------------------------------------------------------------------------------
+
+% Renders a CV event on the sidebar
+% param 1: title
+% param 2: subtitle (optional)
+% param 3: customer, employer, etc,. (optional)
+% param 4: info text (optional)
+\newcommand{\cvmetaevent}[4] {
+	\textcolor{maincol} { \cvtext{\textbf{\begin{flushleft}#1\end{flushleft}}}}
+
+	\ifthenelse{\isempty{#2}}{}{
+	\textcolor{black} {\cvtext{\textbf{#2}} }
+	}
+
+	\ifthenelse{\isempty{#3}}{}{
+		\cvtext{{ \textcolor{maincol} {#3} }}\\
+	}
+
+	\cvtext{#4}\\[14pt]
+}
+
+%---------------------------------------------------------------------------------------
+%	QR CODE
+%----------------------------------------------------------------------------------------
+
+% Renders a qrcode image (centered, relative to the parentwidth)
+% param 1: percent width, from 0 to 1
+\newcommand{\cvqrcode}[1] {
+	\begin{center}
+		\includegraphics[width={#1}\mpwidth]{qrcode}
+	\end{center}
+}
+
+
+% HEADER AND FOOOTER 
+%====================================
+\newcommand\Header[1]{%
+\begin{tikzpicture}[remember picture,overlay]
+\fill[accentcol]
+  (current page.north west) -- (current page.north east) --
+  ([yshift=50pt]current page.north east|-current page text area.north east) --
+  ([yshift=50pt,xshift=-3cm]current page.north|-current page text area.north) --
+  ([yshift=10pt,xshift=-5cm]current page.north|-current page text area.north) --
+  ([yshift=10pt]current page.north west|-current page text area.north west) -- cycle;
+\node[font=\sffamily\bfseries\color{white},anchor=west,
+  xshift=0.7cm,yshift=-0.32cm] at (current page.north west)
+  {\fontsize{12}{12}\selectfont {#1}};
+\end{tikzpicture}%
+}
+
+\newcommand\Footer[1]{%
+\begin{tikzpicture}[remember picture,overlay]
+\fill[lightcol]
+  (current page.south east) -- (current page.south west) --
+  ([yshift=-80pt]current page.south east|-current page text area.south east) --
+  ([yshift=-80pt,xshift=-6cm]current page.south|-current page text area.south) --
+  ([xshift=-2.5cm,yshift=-10pt]current page.south|-current page text area.south) --	
+  ([yshift=-10pt]current page.south east|-current page text area.south east) -- cycle;
+\node[yshift=0.32cm,xshift=9cm] at (current page.south) {\fontsize{10}{10}\selectfont \textbf{\thepage}};
+\end{tikzpicture}%
+}
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+%=====================================
+%============================================================================%
+%
+%
+%
+%	DOCUMENT CONTENT
+%
+%
+%
+%============================================================================%
+\begin{document}
+
+\colseprulecolor{linecol}
+\columnratio{0.25}
+\setlength{\columnsep}{1.55em}
+\setlength{\columnseprule}{0.8pt}
+\begin{paracol}{2}
+	\begin{leftcolumn}
+		%---------------------------------------------------------------------------------------
+		%	META IMAGE
+		%----------------------------------------------------------------------------------------
+        $if(sidebar.image)$
+        \begin{center}
+        \begin{tikzpicture}
+        	\clip (0,0) circle (1.35cm);
+        	\node at (0,0) {\includegraphics[width=2.8cm,height=2.8cm]{$sidebar.image$}};
+        \end{tikzpicture}\\[-2pt]
+        \textcolor{accentcol}{\rule{0.48\linewidth}{1.4pt}}
+        \end{center}
+        \vspace{10pt}
+		$endif$
+
+		%---------------------------------------------------------------------------------------
+		%	META SKILLS
+		%----------------------------------------------------------------------------------------
+		$for(sidebar.bullets)$
+		\icontext{caret-right}{12}{$it$}\\[6pt]
+		$endfor$
+
+		$for(sidebar.sections)$
+
+		$if(sidebar.sections.name)$
+		\cvsection{$sidebar.sections.name$}
+		$endif$
+
+		$for(sidebar.sections.items)$
+		$if(sidebar.sections.items.exp)$
+		\cvskill{$sidebar.sections.items.text$}{$sidebar.sections.items.exp.text$}{$sidebar.sections.items.exp.num$} \\[10pt]
+		$elseif(sidebar.sections.items.inst)$
+		\cvmetaevent{$sidebar.sections.items.time$}{$sidebar.sections.items.text$}{$sidebar.sections.items.inst$}{$sidebar.sections.items.details$}
+		$elseif(sidebar.sections.items.href)$
+		\iconhref{$sidebar.sections.items.icon$}{14}{$sidebar.sections.items.text$}{$sidebar.sections.items.href$}\\[6pt]
+		$elseif(sidebar.sections.items.icon)$
+		\icontext{$sidebar.sections.items.icon$}{14}{$sidebar.sections.items.text$}\\[6pt]
+		$else$
+		\icontext{caret-right}{12}{$it$}\\[6pt]
+		$endif$
+		$endfor$
+		$endfor$
+
+	\end{leftcolumn}
+
+	\begin{rightcolumn}
+		$body$
+		$biblio.tex()$
+	\end{rightcolumn}
+\end{paracol}
+
+
+\end{document}

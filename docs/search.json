@@ -42,6 +42,13 @@
     "text": "Research projects\n\nClonal hematopoiesis and solid tumor treatment\nDevelopment of a hybrid mathematical model combining ODE/SDE systems with an agent-based approach to study how mutations in hematopoietic stem cells shape clonal hematopoiesis and influence treatment response in solid tumors.\n\n\nWithin-host SARS-CoV-2 infection and immune response\nDevelopment of a multiscale within-host model of SARS-CoV-2 infection in the respiratory tract, combining ODE/SDE dynamics, agent-based modeling, spatial viral spread, inflammation, intracellular cell death processes, and fibrosis development.\n\n\nTNF-mediated necroptosis\nDevelopment of a mechanistic ODE model of TNF-mediated necroptosis that extends classical cytoplasmic signaling descriptions by explicitly incorporating nuclear translocation and compartment-specific protein dynamics."
   },
   {
+    "objectID": "index.html#additional-academic-activities",
+    "href": "index.html#additional-academic-activities",
+    "title": "Maxim Miroshnichenko",
+    "section": "Additional academic activities",
+    "text": "Additional academic activities\n\nScientific schools and workshops\nMathematical Modeling in Drug Development\nSirius University, Sochi, Russia · April 24–29, 2023\nSBB-2021 & PlantGen School 2021 Young Scientists Multischool\nNovosibirsk State University, Novosibirsk, Russia · October 4–9, 2021\n\n\nAwards and scholarships\nVladimir Potanin Scholarship\nScholarship recipient · 2022–2023\nI Am a Professional Olympiad, 4th season\nWinner, Biology track, Bachelor’s category · 2020/2021"
+  },
+  {
     "objectID": "index.html#technical-skills",
     "href": "index.html#technical-skills",
     "title": "Maxim Miroshnichenko",
@@ -49,24 +56,38 @@
     "text": "Technical skills\n\n\nProgramming\n\nJulia Python R JavaScript\n\n\n\nMathematical modeling\n\nODEs DDEs SDEs agent-based models dynamical systems optimization\n\n\n\nBioinformatics\n\nGenomic data analysis Transcriptomic data analysis Metagenomic data analysis Functional enrichment analysis\n\n\n\nComputational tools\n\nGit GitHub Bash Linux Docker Conda LaTeX\n\n\n\nLanguages\n\nRussian (native) English (B2/C1)"
   },
   {
-    "objectID": "index.html#conference-presentations-1",
-    "href": "index.html#conference-presentations-1",
-    "title": "Maxim Miroshnichenko",
-    "section": "Conference presentations",
-    "text": "Conference presentations\n\n2025\nA modular mathematical model of the immune response for investigating the pathogenesis of infectious diseases\nModern Models and Methods in Mathematical Immunology\nSirius, Russia · November 3–7, 2025 · Oral presentation\nMathematical model of TNF-induced necroptosis with blocked alternative death pathways\nModern Models and Methods in Mathematical Immunology\nSirius, Russia · November 3–7, 2025 · Oral presentation\n\n\n2024\n14th International Multiconference “Bioinformatics of Genome Regulation and Structure/Systems Biology”\nMathematical Immunology section\nNovosibirsk, Russia · August 5–10, 2024 · Oral presentation in English\n\n\n2022\nApplied Mathematics of Immunology and Virology\nSochi, Russia · November 14–18, 2022 · Oral presentation\n13th International Multiconference “Bioinformatics of Genome Regulation and Structure/Systems Biology”\nMathematical Immunology section\nNovosibirsk, Russia · July 4–8, 2022 · Oral presentation in English\n60th International Scientific Student Conference\nBioinformatics section\nNovosibirsk, Russia · April 10–20, 2022 · Oral presentation\n\n\n2020\nInternational Forum “Biotechnology: State and Prospects of Development”\nMoscow, Russia · October 28–30, 2020 · Conference abstract"
+    "objectID": "content/technical_skills.html",
+    "href": "content/technical_skills.html",
+    "title": "Maxim Miroshnichenko CV",
+    "section": "",
+    "text": "Programming\n\nJulia Python R JavaScript\n\n\n\nMathematical modeling\n\nODEs DDEs SDEs agent-based models dynamical systems optimization\n\n\n\nBioinformatics\n\nGenomic data analysis Transcriptomic data analysis Metagenomic data analysis Functional enrichment analysis\n\n\n\nComputational tools\n\nGit GitHub Bash Linux Docker Conda LaTeX\n\n\n\nLanguages\n\nRussian (native) English (B2/C1)"
   },
   {
-    "objectID": "index.html#conference-talks-and-presentations",
-    "href": "index.html#conference-talks-and-presentations",
-    "title": "Maxim Miroshnichenko",
-    "section": "Conference talks and presentations",
-    "text": "Conference talks and presentations\n\n2025\nA modular mathematical model of the immune response for investigating the pathogenesis of infectious diseases\nModern Models and Methods in Mathematical Immunology\nSirius, Russia · November 3–7, 2025 · Oral presentation\nMathematical model of TNF-induced necroptosis with blocked alternative death pathways\nModern Models and Methods in Mathematical Immunology\nSirius, Russia · November 3–7, 2025 · Oral presentation\n\n\n2024\n14th International Multiconference “Bioinformatics of Genome Regulation and Structure/Systems Biology”\nMathematical Immunology section\nNovosibirsk, Russia · August 5–10, 2024 · Oral presentation in English\n\n\n2022\nApplied Mathematics of Immunology and Virology\nSochi, Russia · November 14–18, 2022 · Oral presentation\n13th International Multiconference “Bioinformatics of Genome Regulation and Structure/Systems Biology”\nMathematical Immunology section\nNovosibirsk, Russia · July 4–8, 2022 · Oral presentation in English\n60th International Scientific Student Conference\nBioinformatics section\nNovosibirsk, Russia · April 10–20, 2022 · Oral presentation\n\n\n2020\nInternational Forum “Biotechnology: State and Prospects of Development”\nMoscow, Russia · October 28–30, 2020 · Conference abstract"
+    "objectID": "content/additional_academic_activities.html",
+    "href": "content/additional_academic_activities.html",
+    "title": "Maxim Miroshnichenko CV",
+    "section": "",
+    "text": "Scientific schools and workshops\nMathematical Modeling in Drug Development\nSirius University, Sochi, Russia · April 24–29, 2023\nSBB-2021 & PlantGen School 2021 Young Scientists Multischool\nNovosibirsk State University, Novosibirsk, Russia · October 4–9, 2021\n\n\nAwards and scholarships\nVladimir Potanin Scholarship\nScholarship recipient · 2022–2023\nI Am a Professional Olympiad, 4th season\nWinner, Biology track, Bachelor’s category · 2020/2021"
   },
   {
-    "objectID": "index.html#additional-academic-activities",
-    "href": "index.html#additional-academic-activities",
-    "title": "Maxim Miroshnichenko",
-    "section": "Additional academic activities",
-    "text": "Additional academic activities\n\nScientific schools and workshops\nMathematical Modeling in Drug Development\nSirius University, Sochi, Russia · April 24–29, 2023\nSBB-2021 & PlantGen School 2021 Young Scientists Multischool\nNovosibirsk State University, Novosibirsk, Russia · October 4–9, 2021\n\n\nAwards and scholarships\nVladimir Potanin Scholarship\nScholarship recipient · 2022–2023\nI Am a Professional Olympiad, 4th season\nWinner, Biology track, Bachelor’s category · 2020/2021"
+    "objectID": "content/conferences.html",
+    "href": "content/conferences.html",
+    "title": "Maxim Miroshnichenko CV",
+    "section": "",
+    "text": "2025\nA modular mathematical model of the immune response for investigating the pathogenesis of infectious diseases\nModern Models and Methods in Mathematical Immunology\nSirius, Russia · November 3–7, 2025 · Oral presentation\nMathematical model of TNF-induced necroptosis with blocked alternative death pathways\nModern Models and Methods in Mathematical Immunology\nSirius, Russia · November 3–7, 2025 · Oral presentation\n\n\n2024\n14th International Multiconference “Bioinformatics of Genome Regulation and Structure/Systems Biology”\nMathematical Immunology section\nNovosibirsk, Russia · August 5–10, 2024 · Oral presentation in English\n\n\n2022\nApplied Mathematics of Immunology and Virology\nSochi, Russia · November 14–18, 2022 · Oral presentation\n13th International Multiconference “Bioinformatics of Genome Regulation and Structure/Systems Biology”\nMathematical Immunology section\nNovosibirsk, Russia · July 4–8, 2022 · Oral presentation in English\n60th International Scientific Student Conference\nBioinformatics section\nNovosibirsk, Russia · April 10–20, 2022 · Oral presentation\n\n\n2020\nInternational Forum “Biotechnology: State and Prospects of Development”\nMoscow, Russia · October 28–30, 2020 · Conference abstract"
+  },
+  {
+    "objectID": "content/publication_metrics.html",
+    "href": "content/publication_metrics.html",
+    "title": "Maxim Miroshnichenko CV",
+    "section": "",
+    "text": "Citation counts from OpenAlex. Updated: 2026-05-02.\nA Modular Mathematical Model of the Immune Response for Investigating the Pathogenesis of Infectious Diseases\nViruses, 2025.\nCitations: 3 · Source: OpenAlex · Updated: 2026-05-02"
+  },
+  {
+    "objectID": "content/publication_metrics.html#publication-metrics",
+    "href": "content/publication_metrics.html#publication-metrics",
+    "title": "Maxim Miroshnichenko CV",
+    "section": "",
+    "text": "Citation counts from OpenAlex. Updated: 2026-05-02.\nA Modular Mathematical Model of the Immune Response for Investigating the Pathogenesis of Infectious Diseases\nViruses, 2025.\nCitations: 3 · Source: OpenAlex · Updated: 2026-05-02"
   }
 ]

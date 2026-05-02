@@ -1,116 +1,104 @@
 ---
-title: "Max"
+title: "Maxim Miroshnichenko"
 format:
   modern2-cv-pdf: default
 
-author: "Max"
-jobtitle: "Mathematical Modeling | Systems Biology | Bioinformatics"
+author: "Maxim Miroshnichenko"
+jobtitle: "Mathematical modeling | Systems biology | Bioinformatics"
 
 cvcolor:
-  main: 2B6777
+  main: 2F3542
   accent: 52AB98
 
 sidebar:
-  bullets:
-    - "Russia / Netherlands"
-    - "Systems biology"
-    - "Mathematical modeling"
+  image: content/profile_photo.png
   sections:
-    - name: Contact
-      items:
-        - icon: envelope
-          text: "your.email@example.com"
-        - icon: github
-          text: "YOUR_USERNAME"
-          href: "https://github.com/YOUR_USERNAME"
-        - icon: home
-          text: "Online CV"
-          href: "https://YOUR_USERNAME.github.io/academic-cv/"
-    - name: Skills
-      items:
-        - text: Julia
-          exp:
-            text: "ODE/DDE modeling"
-            num: 0.8
-        - text: Python
-          exp:
-            text: "data analysis"
-            num: 0.7
-        - text: SciML
-          exp:
-            text: "modeling"
-            num: 0.7
-        - text: Git/GitHub
-          exp:
-            text: "projects"
-            num: 0.6
-    - name: Tools
-      items:
-        - VS Code
-        - Jupyter
-        - Quarto
-        - GitHub
-        - DifferentialEquations.jl
+    - items:
+      - icon: envelope
+        text: "elloquse@gmail.com"
+        href: "mailto:elloquse@gmail.com"
+      - icon: paper-plane
+        text: "Telegram: Elquse"
+        href: "https://t.me/Elquse"
+      - icon: github
+        text: "GitHub: maellomir"
+        href: "https://github.com/maellomir"
+      - icon: id-card
+        text: "ORCID"
+        href: "https://orcid.org/0009-0008-0843-6083"
 
-bibliography: publications.bib
 execute:
   echo: false
 ---
 
-# Max
+# Maxim Miroshnichenko
 
-**Mathematical modeling | Systems biology | Bioinformatics**
-
-[GitHub](https://github.com/maellomir) · [ORCID](#) · [Google Scholar](#) · [Download PDF](cv-pdf.pdf)
+**Mathematical modeling | Systems biology | Bioinformatics**  
+Sirius University of Science and Technology, Sirius, Russia
 
 ## Research interests
 
-I work on mathematical modeling of biological systems, with a focus on intracellular cell death mechanisms, immune response dynamics, and systems biology.
+My research focuses on mechanistic modeling of biological systems, particularly immune response dynamics and regulated cell death. I am interested in how intracellular signaling mechanisms, such as TNF-mediated necroptosis, can be connected to population-level and tissue-level inflammatory processes.
 
-My current interests include:
+```{=latex}
+\vspace{4pt}
+```
 
-- TNF-mediated necroptosis
-- ODE and DDE models
-- Within-host viral infection models
-- Systems biology and bioinformatics
-- Machine learning for biological data
+Current research directions:
+
+- intracellular models of cell death signaling
+- within-host models of viral infection and immune response
+- multiscale modeling of cell death-driven inflammation
+- differential-equation and agent-based models of biological systems
+- Julia and Python-based computational workflows
 
 ## Education
 
-**PhD / Aspirantura**  
-Institution name, field  
-Year–present
-
-**MSc**  
-Institution name, field  
-Year–Year
+```{=latex}
+\cveducation{PhD Student in Computational Biology}{2023-present}{Sirius University of Science and Technology}{Computational Biology track}
+\cveducation{MSc in Information Biology and Bioinformatics}{2021-2023}{Novosibirsk State University}{Faculty of Natural Sciences, Department of Information Biology. GPA: 4.88 / 5}
+\cveducation{BSc in Biology}{2017-2021}{Tomsk State University}{Biological Institute, Department of Plant Physiology, Biotechnology and Bioinformatics. GPA: 4.875 / 5}
+```
 
 ## Publications
 
-::: {#refs}
-:::
+```{=latex}
+\cvprojectitem{A modular mathematical model of the immune response for investigating the pathogenesis of infectious diseases}{Viruses, 17(5), 589. Published in 2025}{Miroshnichenko M. I., Kolpakov F. A., Akberdin I. R. DOI: 10.3390/v17050589. Citations: 3. Q1 (SCImago). Updated 2026-05-02.}
+```
 
 ## Conference presentations
 
-**2026** — Title of presentation  
-Conference name, type of presentation.
-
-**2025** — Title of presentation  
-Conference name, type of presentation.
+```{=latex}
+\cvdateditem{2025}{A modular mathematical model of the immune response for investigating the pathogenesis of infectious diseases}{Modern Models and Methods in Mathematical Immunology, Sirius, Russia, November 3-7, 2025. Oral presentation.}
+\cvdateditem{2025}{Mathematical model of TNF-induced necroptosis with blocked alternative death pathways}{Modern Models and Methods in Mathematical Immunology, Sirius, Russia, November 3-7, 2025. Oral presentation.}
+\cvdateditem{2024}{14th International Multiconference "Bioinformatics of Genome Regulation and Structure/Systems Biology"}{Mathematical Immunology section, Novosibirsk, Russia, August 5-10, 2024. Oral presentation in English.}
+\cvdateditem{2022}{Applied Mathematics of Immunology and Virology}{Sochi, Russia, November 14-18, 2022. Oral presentation.}
+\cvdateditem{2022}{13th International Multiconference "Bioinformatics of Genome Regulation and Structure/Systems Biology"}{Mathematical Immunology section, Novosibirsk, Russia, July 4-8, 2022. Oral presentation in English.}
+\cvdateditem{2022}{60th International Scientific Student Conference}{Bioinformatics section, Novosibirsk, Russia, April 10-20, 2022. Oral presentation.}
+\cvdateditem{2020}{International Forum "Biotechnology: State and Prospects of Development"}{Moscow, Russia, October 28-30, 2020. Conference abstract.}
+```
 
 ## Research projects
 
-### TNF-mediated necroptosis model
+```{=latex}
+\cvprojectitem{Clonal hematopoiesis and solid tumor treatment}{Hybrid ODE/SDE and agent-based modeling}{Development of a hybrid mathematical model combining ODE/SDE systems with an agent-based approach to study how mutations in hematopoietic stem cells shape clonal hematopoiesis and influence treatment response in solid tumors.}
+\cvprojectitem{Within-host SARS-CoV-2 infection and immune response}{Multiscale within-host dynamics}{Development of a multiscale within-host model of SARS-CoV-2 infection in the respiratory tract, combining ODE/SDE dynamics, agent-based modeling, spatial viral spread, inflammation, intracellular cell death processes, and fibrosis development.}
+\cvprojectitem{TNF-mediated necroptosis}{Mechanistic intracellular signaling model}{Development of a mechanistic ODE model of TNF-mediated necroptosis that extends classical cytoplasmic signaling descriptions by explicitly incorporating nuclear translocation and compartment-specific protein dynamics.}
+```
 
-Mathematical model of intracellular TNF-mediated necroptosis based on protein interaction dynamics.
+## Additional academic activities
 
-### Within-host SARS-CoV-2 immune response model
-
-ODE/DDE model describing viral infection dynamics, immune response, cytokine production, and cell population changes.
+```{=latex}
+\cvdateditem{2023}{Mathematical Modeling in Drug Development}{Sirius University, Sochi, Russia, April 24-29, 2023. Scientific school and workshop.}
+\cvdateditem{2021}{SBB-2021 \& PlantGen School 2021 Young Scientists Multischool}{Novosibirsk State University, Novosibirsk, Russia, October 4-9, 2021. Scientific school.}
+\cvdateditem{2022-2023}{Vladimir Potanin Scholarship}{Scholarship recipient.}
+\cvdateditem{2020/2021}{I Am a Professional Olympiad, 4th season}{Winner, Biology track, Bachelor's category.}
+```
 
 ## Technical skills
 
-**Programming:** Julia, Python, R  
-**Modeling:** ODEs, DDEs, parameter estimation, optimization  
-**Tools:** Git, GitHub, VS Code, Jupyter, SciML  
-**Fields:** Systems biology, bioinformatics, mathematical biology
+```{=latex}
+\cvskillrow{Programming}{Julia, Python, R, JavaScript}{Mathematical modeling}{ODEs, DDEs, SDEs, agent-based models, dynamical systems, optimization}
+\cvskillrow{Bioinformatics}{Genomic, transcriptomic and metagenomic data analysis; functional enrichment analysis}{Computational tools}{Git, GitHub, Bash, Linux, Docker, Conda, LaTeX, Quarto}
+\cvskillsingle{Languages}{Russian (native), English (B2/C1)}
+```

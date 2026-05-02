@@ -4,5 +4,6 @@
 *.log
 *.out
 *.tex
+!_extensions/schochastics/modern2-cv/template.tex
 *.fdb_latexmk
 __pycache__/
